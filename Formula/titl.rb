@@ -1,8 +1,8 @@
 class Titl < Formula
   desc "Local whisper.cpp subtitles and translation for YouTube in Chrome"
   homepage "https://github.com/rawmind/titl"
-  url "https://github.com/rawmind/titl/archive/refs/tags/v0.1.22.tar.gz"
-  sha256 "512bccd40b080de0a018fca4561f0c502dc94eae5a287495b2bd51cc2a89c97d"
+  url "https://github.com/rawmind/titl/archive/refs/tags/v0.1.23.tar.gz"
+  sha256 "1b7e1dd9957c3ea9b5de74d51eb04d426078b9feadd1d4e66aba791ebab70620"
   license "MIT"
   head "https://github.com/rawmind/titl.git", branch: "master"
 
