@@ -12,7 +12,6 @@ class Bubble < Formula
 
   def install
     ldflags = %W[
-      -s -w
       -X bubble/internal/version.version=#{version}
       -X bubble/internal/version.date=#{time.iso8601}
     ]
