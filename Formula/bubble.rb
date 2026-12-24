@@ -13,6 +13,7 @@ class Bubble < Formula
   def install
     ldflags = %W[
       -X bubble/internal/version.version=#{version}
+      -X bubble/internal/version.commit=8f26d286589b
       -X bubble/internal/version.date=#{time.iso8601}
     ]
     system "go", "build", *std_go_args(ldflags:), "./cmd/bubble"
