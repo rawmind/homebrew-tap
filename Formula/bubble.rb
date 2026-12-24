@@ -1,8 +1,8 @@
 class Bubble < Formula
   desc "Sandbox on macOS for working with coding agents (Lima VM + gVisor)"
   homepage "https://github.com/rawmind/bubble"
-  url "https://github.com/rawmind/bubble/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "a9fba96ca7b73a7df9faed63f60e80ef78781558775e58c288f8b8a7e8073117"
+  url "https://github.com/rawmind/bubble/archive/refs/tags/v0.3.1.tar.gz"
+  sha256 "c1094710300803f5af5e008efd596bb36079d94bb2e58bd011e2b31f8ccb94ad"
   license :cannot_represent
   head "https://github.com/rawmind/bubble.git", branch: "master"
 
