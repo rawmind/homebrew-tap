@@ -1,8 +1,8 @@
 class Bubble < Formula
   desc "Sandbox on macOS for working with coding agents (Lima VM + gVisor)"
   homepage "https://github.com/rawmind/bubble"
-  url "https://github.com/rawmind/bubble/archive/refs/tags/v0.3.1.tar.gz"
-  sha256 "c1094710300803f5af5e008efd596bb36079d94bb2e58bd011e2b31f8ccb94ad"
+  url "https://github.com/rawmind/bubble/archive/refs/tags/v0.4.0.tar.gz"
+  sha256 "a8444278a440916ca381118624eb2fae0f99f39c7e11dfc78424dd20f903359b"
   license :cannot_represent
   head "https://github.com/rawmind/bubble.git", branch: "master"
 
@@ -13,7 +13,7 @@ class Bubble < Formula
   def install
     ldflags = %W[
       -X bubble/internal/version.version=#{version}
-      -X bubble/internal/version.commit=8f26d286589b
+      -X bubble/internal/version.commit=8641e7c44fc9
       -X bubble/internal/version.date=#{time.iso8601}
     ]
     system "go", "build", *std_go_args(ldflags:), "./cmd/bubble"
