@@ -3,7 +3,7 @@ class Bubble < Formula
   homepage "https://github.com/rawmind/bubble"
   url "https://github.com/rawmind/bubble/archive/refs/tags/v0.5.3.tar.gz"
   sha256 "420c9987e47d1c29798fa23a8613597eff4c4061354eddc421102a00f82c4881"
-  license :cannot_represent
+  license "Apache-2.0"
   head "https://github.com/rawmind/bubble.git", branch: "master"
 
   depends_on "go" => :build
